@@ -1,0 +1,12 @@
+name: ArisLogin
+version: 1.0
+main: me.arismc.ArisLogin
+api-version: '1.21'
+author: ArisMC
+folia-supported: true
+description: ᴀᴜᴛʜ ᴘʟᴜɢɪɴ ꜰᴏʀ ᴀʀɪs ɴᴇᴛᴡᴏʀᴋ
+commands:
+  dangky:
+    description: Đăng ký tài khoản
+  dangnhap:
+    description: Đăng nhập tài khoản
